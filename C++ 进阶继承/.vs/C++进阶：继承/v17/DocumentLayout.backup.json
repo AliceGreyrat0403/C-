@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9633C444-3A32-4AE6-99DC-F65D7D69A12F}|C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F.vcxproj|D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\Test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9633C444-3A32-4AE6-99DC-F65D7D69A12F}|C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F.vcxproj|solutionrelative:C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\Test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test.cpp",
+              "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\Test.cpp",
+              "RelativeDocumentMoniker": "C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\Test.cpp",
+              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\Test.cpp",
+              "RelativeToolTip": "C\u002B\u002B\u8FDB\u9636\uFF1A\u7EE7\u627F\\Test.cpp",
+              "ViewState": "AgIAAJECAAAAAAAAAAAcwMMCAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-21T13:52:48.353Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
