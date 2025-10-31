@@ -1,0 +1,67 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\map\u7684\u4F7F\u7528\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2CB9DA9-B9B7-466F-99E0-05F70B4A9773}|map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528.vcxproj|D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F2CB9DA9-B9B7-466F-99E0-05F70B4A9773}|map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528.vcxproj|solutionrelative:map\u7684\u4F7F\u7528\\Test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\map||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "map",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\map",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\map",
+              "ViewState": "AgIAAFUBAAAAAAAAAAAEwF8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-30T15:07:19.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test.cpp",
+              "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp",
+              "RelativeDocumentMoniker": "map\u7684\u4F7F\u7528\\Test.cpp",
+              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp",
+              "RelativeToolTip": "map\u7684\u4F7F\u7528\\Test.cpp",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAI0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-30T14:01:51.067Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
