@@ -43,7 +43,8 @@
               "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\map",
               "ViewState": "AgIAAFUBAAAAAAAAAAAEwF8BAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-10-30T15:07:19.414Z"
+              "WhenOpened": "2025-10-30T15:07:19.414Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -51,9 +52,9 @@
               "Title": "Test.cpp",
               "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\map\u5BB9\u5668\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp",
               "RelativeDocumentMoniker": "map\u7684\u4F7F\u7528\\Test.cpp",
-              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\map\u5BB9\u5668\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp*",
-              "RelativeToolTip": "map\u7684\u4F7F\u7528\\Test.cpp*",
-              "ViewState": "AgIAANQAAAAAAAAAAAAAANgAAAABAAAAAAAAAA==",
+              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\map\u5BB9\u5668\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp",
+              "RelativeToolTip": "map\u7684\u4F7F\u7528\\Test.cpp",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAJAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-30T14:01:51.067Z",
               "EditorCaption": ""

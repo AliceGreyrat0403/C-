@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\map\u7684\u4F7F\u7528\\",
+  "WorkspaceRootPath": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\map\u5BB9\u5668\u7684\u4F7F\u7528\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F2CB9DA9-B9B7-466F-99E0-05F70B4A9773}|map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528.vcxproj|D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{F2CB9DA9-B9B7-466F-99E0-05F70B4A9773}|map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528.vcxproj|D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\map\u5BB9\u5668\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F2CB9DA9-B9B7-466F-99E0-05F70B4A9773}|map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528.vcxproj|solutionrelative:map\u7684\u4F7F\u7528\\Test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
@@ -50,11 +50,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Test.cpp",
-              "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp",
+              "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\map\u5BB9\u5668\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp",
               "RelativeDocumentMoniker": "map\u7684\u4F7F\u7528\\Test.cpp",
-              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u5B66\u4E60\u6253\u5361\\jqj_cpp\\map\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp",
+              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\map\u5BB9\u5668\u7684\u4F7F\u7528\\map\u7684\u4F7F\u7528\\Test.cpp",
               "RelativeToolTip": "map\u7684\u4F7F\u7528\\Test.cpp",
-              "ViewState": "AgIAAIoAAAAAAAAAAAAAAI0AAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAuwJAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-30T14:01:51.067Z",
               "EditorCaption": ""
