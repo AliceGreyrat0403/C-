@@ -1,0 +1,14 @@
+﻿  Tree.cpp
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(36,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(39,22): warning C4267: “参数”: 从“size_t”转换到“_Ty”，可能丢失数据
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(39,22): warning C4267:         with
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(39,22): warning C4267:         [
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(39,22): warning C4267:             _Ty=int
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(39,22): warning C4267:         ]
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(64,18): warning C4267: “参数”: 从“size_t”转换到“const K”，可能丢失数据
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(64,18): warning C4267:         with
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(64,18): warning C4267:         [
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(64,18): warning C4267:             K=int
+D:\比特C++进阶\c-advanced\RBTree\RBTree\Tree.cpp(64,18): warning C4267:         ]
+D:\比特C++进阶\c-advanced\RBTree\RBTree\RBTree.h(370,1): warning C4715: “RBTree<int,int>::_InOrder”: 不是所有的控件路径都返回值
+  RBTree.vcxproj -> D:\比特C++进阶\c-advanced\RBTree\x64\Debug\RBTree.exe
