@@ -1,0 +1,18 @@
+﻿  Test.cpp
+D:\比特C++进阶\c-advanced\Hash\Hash\HashTable.h(97,56): warning C4267: “参数”: 从“size_t”转换到“unsigned long”，可能丢失数据
+  (编译源文件“Test.cpp”)
+      D:\比特C++进阶\c-advanced\Hash\Hash\HashTable.h(97,56):
+      模板实例化上下文(最早的实例化上下文)为
+          D:\比特C++进阶\c-advanced\Hash\Hash\Test.cpp(53,28):
+          查看对正在编译的 类 模板 实例化“HashTable<std::string,std::string,HashFunc<std::string>>”的引用
+          D:\比特C++进阶\c-advanced\Hash\Hash\HashTable.h(74,7):
+          在编译 类 模板 成员函数“bool HashTable<std::string,std::string,HashFunc<std::string>>::Insert(const std::pair<K,V> &)”时
+          with
+          [
+              K=std::string,
+              V=std::string
+          ]
+              D:\比特C++进阶\c-advanced\Hash\Hash\Test.cpp(54,13):
+              请参阅 "TestHT2" 中对 "HashTable<std::string,std::string,HashFunc<std::string>>::Insert" 的第一个引用
+  
+  Hash.vcxproj -> D:\比特C++进阶\c-advanced\Hash\x64\Debug\Hash.exe
