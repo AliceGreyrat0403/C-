@@ -1,0 +1,41 @@
+﻿  Test.cpp
+D:\比特C++进阶\c-advanced\哈希表封装unordered_map、unordered_set\哈希表封装unordered_map、unordered_set\HashTable.h(261,66): warning C4267: “参数”: 从“size_t”转换到“unsigned long”，可能丢失数据
+  (编译源文件“Test.cpp”)
+      D:\比特C++进阶\c-advanced\哈希表封装unordered_map、unordered_set\哈希表封装unordered_map、unordered_set\HashTable.h(261,66):
+      模板实例化上下文(最早的实例化上下文)为
+          D:\比特C++进阶\c-advanced\哈希表封装unordered_map、unordered_set\哈希表封装unordered_map、unordered_set\Test.cpp(12,27):
+          查看对正在编译的 类 模板 实例化“jqj::unordered_set<int,HashFunc<K>>”的引用
+          with
+          [
+              K=int
+          ]
+          D:\比特C++进阶\c-advanced\哈希表封装unordered_map、unordered_set\哈希表封装unordered_map、unordered_set\unordered_set.h(17,73):
+          查看对正在编译的 类 模板 实例化“Hash_bucket::HashTable<K,const K,jqj::unordered_set<K,HashFunc<K>>::SetKeyOfT,Hash>”的引用
+          with
+          [
+              K=int,
+              Hash=HashFunc<int>
+          ]
+          D:\比特C++进阶\c-advanced\哈希表封装unordered_map、unordered_set\哈希表封装unordered_map、unordered_set\HashTable.h(237,24):
+          在编译 类 模板 成员函数“std::pair<Hash_bucket::HTIterator<K,T,T &,T *,KeyOfT,Hash>,bool> Hash_bucket::HashTable<K,const K,KeyOfT,Hash>::Insert(T &)”时
+          with
+          [
+              K=int,
+              T=int,
+              KeyOfT=jqj::unordered_set<int,HashFunc<int>>::SetKeyOfT,
+              Hash=HashFunc<int>
+          ]
+              D:\比特C++进阶\c-advanced\哈希表封装unordered_map、unordered_set\哈希表封装unordered_map、unordered_set\unordered_set.h(42,4):
+              请参阅 "jqj::unordered_set<int,HashFunc<K>>::insert" 中对 "Hash_bucket::HashTable<K,const K,jqj::unordered_set<K,HashFunc<K>>::SetKeyOfT,Hash>::Insert" 的第一个引用
+          with
+          [
+              K=int
+          ]
+              D:\比特C++进阶\c-advanced\哈希表封装unordered_map、unordered_set\哈希表封装unordered_map、unordered_set\Test.cpp(27,11):
+              请参阅 "main" 中对 "jqj::unordered_set<int,HashFunc<K>>::insert" 的第一个引用
+          with
+          [
+              K=int
+          ]
+  
+  哈希表封装unordered_map、unordered_set.vcxproj -> D:\比特C++进阶\c-advanced\哈希表封装unordered_map、unordered_set\x64\Debug\哈希表封装unordered_map、unordered_set.exe

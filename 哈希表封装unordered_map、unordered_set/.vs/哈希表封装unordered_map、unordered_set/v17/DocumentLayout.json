@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47DEAE2A-83EC-4144-8027-9F1F79219EB8}|\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set.vcxproj|D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_map.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47DEAE2A-83EC-4144-8027-9F1F79219EB8}|\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set.vcxproj|solutionrelative:\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_map.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DEAE2A-83EC-4144-8027-9F1F79219EB8}|\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set.vcxproj|D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_set.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47DEAE2A-83EC-4144-8027-9F1F79219EB8}|\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set.vcxproj|solutionrelative:\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_set.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DEAE2A-83EC-4144-8027-9F1F79219EB8}|\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set.vcxproj|D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\HashTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47DEAE2A-83EC-4144-8027-9F1F79219EB8}|\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set.vcxproj|solutionrelative:\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\HashTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DEAE2A-83EC-4144-8027-9F1F79219EB8}|\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set.vcxproj|D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\Test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47DEAE2A-83EC-4144-8027-9F1F79219EB8}|\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set.vcxproj|solutionrelative:\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\Test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\18106\\Desktop\\\u6BD4\u7279\u8BFE\u7A0B\u5B66\u4E60\u8BFE\u4EF6\\C\u002B\u002B\u6E90\u7801\\stl_hashtable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\18106\\Desktop\\\u6BD4\u7279\u8BFE\u7A0B\u5B66\u4E60\u8BFE\u4EF6\\C\u002B\u002B\u6E90\u7801\\stl_hash_set.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\18106\\Desktop\\\u6BD4\u7279\u8BFE\u7A0B\u5B66\u4E60\u8BFE\u4EF6\\C\u002B\u002B\u6E90\u7801\\stl_hash_map.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d3750d8a-574b-4fb3-b7e2-aa8af40e8231}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "stl_hashtable.h",
+              "DocumentMoniker": "C:\\Users\\18106\\Desktop\\\u6BD4\u7279\u8BFE\u7A0B\u5B66\u4E60\u8BFE\u4EF6\\C\u002B\u002B\u6E90\u7801\\stl_hashtable.h",
+              "ToolTip": "C:\\Users\\18106\\Desktop\\\u6BD4\u7279\u8BFE\u7A0B\u5B66\u4E60\u8BFE\u4EF6\\C\u002B\u002B\u6E90\u7801\\stl_hashtable.h [\u53EA\u8BFB]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-14T06:24:26.171Z",
+              "EditorCaption": " [\u53EA\u8BFB]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "stl_hash_set.h",
+              "DocumentMoniker": "C:\\Users\\18106\\Desktop\\\u6BD4\u7279\u8BFE\u7A0B\u5B66\u4E60\u8BFE\u4EF6\\C\u002B\u002B\u6E90\u7801\\stl_hash_set.h",
+              "ToolTip": "C:\\Users\\18106\\Desktop\\\u6BD4\u7279\u8BFE\u7A0B\u5B66\u4E60\u8BFE\u4EF6\\C\u002B\u002B\u6E90\u7801\\stl_hash_set.h [\u53EA\u8BFB]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-14T06:24:10.842Z",
+              "EditorCaption": " [\u53EA\u8BFB]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "stl_hash_map.h",
+              "DocumentMoniker": "C:\\Users\\18106\\Desktop\\\u6BD4\u7279\u8BFE\u7A0B\u5B66\u4E60\u8BFE\u4EF6\\C\u002B\u002B\u6E90\u7801\\stl_hash_map.h",
+              "ToolTip": "C:\\Users\\18106\\Desktop\\\u6BD4\u7279\u8BFE\u7A0B\u5B66\u4E60\u8BFE\u4EF6\\C\u002B\u002B\u6E90\u7801\\stl_hash_map.h [\u53EA\u8BFB]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-14T06:24:09.001Z",
+              "EditorCaption": " [\u53EA\u8BFB]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HashTable.h",
+              "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\HashTable.h",
+              "RelativeDocumentMoniker": "\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\HashTable.h",
+              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\HashTable.h",
+              "RelativeToolTip": "\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\HashTable.h",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-13T13:05:25.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "unordered_set.h",
+              "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_set.h",
+              "RelativeDocumentMoniker": "\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_set.h",
+              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_set.h",
+              "RelativeToolTip": "\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_set.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-13T13:05:05.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "unordered_map.h",
+              "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_map.h",
+              "RelativeDocumentMoniker": "\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_map.h",
+              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_map.h",
+              "RelativeToolTip": "\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\unordered_map.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-13T13:04:53.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Test.cpp",
+              "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\Test.cpp",
+              "RelativeDocumentMoniker": "\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\Test.cpp",
+              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\Test.cpp",
+              "RelativeToolTip": "\u54C8\u5E0C\u8868\u5C01\u88C5unordered_map\u3001unordered_set\\Test.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-13T13:04:24.685Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
