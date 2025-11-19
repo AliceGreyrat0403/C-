@@ -11,16 +11,32 @@ namespace jqj
 		T _data;						// 节点存储的数据
 
 		// --------------节点构造函数--------------
-		list_node(const T& x = T())
-			:_next(nullptr)
+		//// 左值
+		//list_node(const T& x = T())
+		//	:_next(nullptr)
+		//	, _prev(nullptr)
+		//	, _data(x)			// 拷贝构造
+		//{}						// x 节点数据，默认为T类型的默认值
+
+		//// 右值
+		//list_node(T&& x)
+		//	:_next(nullptr)
+		//	, _prev(nullptr)
+		//	, _data(move(x))	// 移动构造或拷贝构造
+		//{}						// x 节点数据，默认为T类型的默认值
+
+		template<class X>
+		list_node(X&& x = T())
+			: _next(nullptr)
 			, _prev(nullptr)
-			, _data(x) // x 节点数据，默认为T类型的默认值
-		{}
+			, _data(forward<X>(x))	// 拷贝构造
+		{
+		}
 	};
 
 	// --------------链表迭代器--------------
 	// 实现双向迭代器功能，支持前向和后向遍历
-	template<class T, class Ref,class Ptr> // T 数据类型
+	template<class T, class Ref, class Ptr> // T 数据类型
 	// Ref 引用类型（T& 或 const T&）
 	struct list_iterator
 	{
@@ -33,7 +49,8 @@ namespace jqj
 		// 迭代器构造函数
 		list_iterator(Node* node)
 			:_node(node)
-		{}
+		{
+		}
 
 		// 迭代器解引用操作
 		// *it = 1
@@ -90,62 +107,6 @@ namespace jqj
 			return _node == s._node;
 		}
 	};
-
-	//template<class T>
-	//struct list_const_literator
-	//{
-	//	using Self = list_const_literator<T>;
-	//	using Node = list_node<T>; Node* _node;
-	//	Node* _node;
-
-	//	list_const_iterator(Node* node)
-	//		:_node(node)
-	//	{ }
-
-	//	// *it
-	//	const T& operator*()
-	//	{
-	//		return _node->_data;;
-	//	}
-
-	//	// ++it
-	//	Self& operator++()
-	//	{
-	//		_node = _node->_next;
-	//		return *this;
-	//	}
-
-	//	Self operator++(int)
-	//	{
-	//		Self tmp(*this);
-	//		_node = _node->_next;
-	//		return *this;
-	//	}
-
-	//	// --it
-	//	Self& operator--()
-	//	{
-	//		_node = _node->_prev;
-	//		return *this;
-	//	}
-
-	//	Self operator--(int)
-	//	{
-	//		Self tmp(*this);
-	//		_node = _node->_prev;
-	//		return tmp;
-	//	}
-
-	//	bool operator!=(const Self& s) const
-	//	{
-	//		return _node != s._node;
-	//	}
-
-	//	bool operator==(const Self& s) const
-	//	{
-	//		return _node == s._node;
-	//	}
-	//};
 
 	// --------------链表主体类--------------
 	template<class T>
@@ -215,7 +176,7 @@ namespace jqj
 
 		// 范围构造函数
 		// InputIterator 输入迭代器类型
-		template <class InputIterator> 
+		template <class InputIterator>
 		list(InputIterator first, InputIterator last) // first 范围起始迭代器 // last 范围结束迭代器
 		{
 			empty_init();
@@ -287,7 +248,7 @@ namespace jqj
 			return *this;
 		}
 
-		////
+		////现代写法
 		//list(list<T>& lt)
 		//	list(const list& lt)
 		//{
@@ -323,21 +284,28 @@ namespace jqj
 			}
 		}
 
-		//void push_back(const T& x)
-		//{
-		//	Node* newnode = new Node(x);
-		//	Node* tail = _head->_prev;
-		//	tail->_next = newnode;
-		//	newnode->_prev = tail;
-		//	newnode->_next = _head;
-		//	_head->_prev = newnode;
-		//}
-
-		// -----------------元素访问操作--------------------
-		// 复用
-		void push_back(const T& x) // 在链表尾部插入元素，x：要插入的元素值
+		void push_back(const T& x)
 		{
 			insert(end(), x);
+		}
+
+		// 不是万能引用
+		// 因为T是list的参数，list<jqj::string>实例化时，T就确定了
+		void push_back(T&& x)
+		{
+			insert(end(), move(x)); // 强转右值
+		}
+
+		template<class... Args>
+		void emplace_back(Args&&... args);
+
+		template<class X>
+		void push_back(X&& x)
+		{
+			// 保持x的属性往下传递
+			// 实例化push_back(jqj::string&& x)，保持右值属性往下传递
+			// 实例化push_back(jqj::string& x)，保持左值属性往下传递
+			insert(end(), forward<X>(x));
 		}
 
 		// 在链表头部插入元素，x：要插入的元素值
@@ -358,13 +326,46 @@ namespace jqj
 			erase(begin());
 		}
 
-		// ---------------- 指定位置操作 ----------------
-		// 在指定位置前插入元素
-		void insert(iterator pos, const T& x) // pos：插入位置的迭代器，x：要插入的元素值
+		//// ---------------- 指定位置操作 ----------------
+		//// 在指定位置前插入元素
+		//void insert(iterator pos, const T& x) // pos：插入位置的迭代器，x：要插入的元素值
+		//{
+		//	Node* cur = pos._node;
+		//	Node* prev = cur->_prev;
+		//	Node* newnode = new Node(x);
+
+		//	// // 连接新节点：prev -> newnode -> cur
+		//	// prev newnode cur
+		//	prev->_next = newnode;
+		//	newnode->_prev = prev;
+		//	newnode->_next = cur;
+		//	cur->_prev = newnode;
+
+		//	++_size;
+		//}
+
+		//void insert(iterator pos, T&& x) // pos：插入位置的迭代器，x：要插入的元素值
+		//{
+		//	Node* cur = pos._node;
+		//	Node* prev = cur->_prev;
+		//	Node* newnode = new Node(move(x));
+
+		//	// // 连接新节点：prev -> newnode -> cur
+		//	// prev newnode cur
+		//	prev->_next = newnode;
+		//	newnode->_prev = prev;
+		//	newnode->_next = cur;
+		//	cur->_prev = newnode;
+
+		//	++_size;
+		//}
+
+		template<class X>
+		void insert(iterator pos, X&& x) // pos：插入位置的迭代器，x：要插入的元素值
 		{
 			Node* cur = pos._node;
 			Node* prev = cur->_prev;
-			Node* newnode = new Node(x);
+			Node* newnode = new Node(forward<X>(x));
 
 			// // 连接新节点：prev -> newnode -> cur
 			// prev newnode cur
