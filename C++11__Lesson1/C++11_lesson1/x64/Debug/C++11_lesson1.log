@@ -1,0 +1,4 @@
+﻿  Test.cpp
+D:\比特C++进阶\c-advanced\C++11_lesson1\C++11_lesson1\Test.cpp(490,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+D:\比特C++进阶\c-advanced\C++11_lesson1\C++11_lesson1\Test.cpp(490,36): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  C++11_lesson1.vcxproj -> D:\比特C++进阶\c-advanced\C++11_lesson1\x64\Debug\C++11_lesson1.exe
