@@ -1,0 +1,4 @@
+﻿  Test.cpp
+D:\比特C++进阶\c-advanced\C++异常\C++异常\Test.cpp(379,6): warning C4101: “len”: 未引用的局部变量
+D:\比特C++进阶\c-advanced\C++异常\C++异常\Test.cpp(379,11): warning C4101: “time”: 未引用的局部变量
+  C++异常.vcxproj -> D:\比特C++进阶\c-advanced\C++异常\x64\Debug\C++异常.exe
