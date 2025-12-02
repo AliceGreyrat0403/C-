@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "秃秃的背景设置", "秃秃的背景设置\秃秃的背景设置.vcxproj", "{AB913B30-566B-47A8-A0AF-AF2963866570}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB913B30-566B-47A8-A0AF-AF2963866570}.Debug|x64.ActiveCfg = Debug|x64
+		{AB913B30-566B-47A8-A0AF-AF2963866570}.Debug|x64.Build.0 = Debug|x64
+		{AB913B30-566B-47A8-A0AF-AF2963866570}.Debug|x86.ActiveCfg = Debug|Win32
+		{AB913B30-566B-47A8-A0AF-AF2963866570}.Debug|x86.Build.0 = Debug|Win32
+		{AB913B30-566B-47A8-A0AF-AF2963866570}.Release|x64.ActiveCfg = Release|x64
+		{AB913B30-566B-47A8-A0AF-AF2963866570}.Release|x64.Build.0 = Release|x64
+		{AB913B30-566B-47A8-A0AF-AF2963866570}.Release|x86.ActiveCfg = Release|Win32
+		{AB913B30-566B-47A8-A0AF-AF2963866570}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {021BA0EF-C664-446C-820D-6B20C6926A00}
+	EndGlobalSection
+EndGlobal
