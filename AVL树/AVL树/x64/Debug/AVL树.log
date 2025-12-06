@@ -1,0 +1,13 @@
+﻿  Test.cpp
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(35,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(38,22): warning C4267: “参数”: 从“size_t”转换到“_Ty”，可能丢失数据
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(38,22): warning C4267:         with
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(38,22): warning C4267:         [
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(38,22): warning C4267:             _Ty=int
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(38,22): warning C4267:         ]
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(61,18): warning C4267: “参数”: 从“size_t”转换到“const K”，可能丢失数据
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(61,18): warning C4267:         with
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(61,18): warning C4267:         [
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(61,18): warning C4267:             K=int
+D:\比特C++学习打卡\jqj_cpp\AVL树\AVL树\Test.cpp(61,18): warning C4267:         ]
+  AVL树.vcxproj -> D:\比特C++学习打卡\jqj_cpp\AVL树\x64\Debug\AVL树.exe
