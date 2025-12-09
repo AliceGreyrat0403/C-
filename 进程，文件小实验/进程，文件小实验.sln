@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "进程，文件小实验", "进程，文件小实验\进程，文件小实验.vcxproj", "{49F0B695-1921-4AF0-B42F-29C288A0858A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{49F0B695-1921-4AF0-B42F-29C288A0858A}.Debug|x64.ActiveCfg = Debug|x64
+		{49F0B695-1921-4AF0-B42F-29C288A0858A}.Debug|x64.Build.0 = Debug|x64
+		{49F0B695-1921-4AF0-B42F-29C288A0858A}.Debug|x86.ActiveCfg = Debug|Win32
+		{49F0B695-1921-4AF0-B42F-29C288A0858A}.Debug|x86.Build.0 = Debug|Win32
+		{49F0B695-1921-4AF0-B42F-29C288A0858A}.Release|x64.ActiveCfg = Release|x64
+		{49F0B695-1921-4AF0-B42F-29C288A0858A}.Release|x64.Build.0 = Release|x64
+		{49F0B695-1921-4AF0-B42F-29C288A0858A}.Release|x86.ActiveCfg = Release|Win32
+		{49F0B695-1921-4AF0-B42F-29C288A0858A}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C70E42EA-A7A8-4943-AB1E-F3B525A845D7}
+	EndGlobalSection
+EndGlobal
