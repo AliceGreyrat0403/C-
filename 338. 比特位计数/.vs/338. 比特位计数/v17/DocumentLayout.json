@@ -14,24 +14,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Test.cpp",
-              "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\Test.cpp",
-              "RelativeDocumentMoniker": "338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\Test.cpp",
-              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\Test.cpp",
-              "RelativeToolTip": "338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\Test.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-12-11T08:13:09.48Z",
-              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
@@ -48,6 +35,19 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test.cpp",
+              "DocumentMoniker": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\Test.cpp",
+              "RelativeDocumentMoniker": "338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\Test.cpp",
+              "ToolTip": "D:\\\u6BD4\u7279C\u002B\u002B\u8FDB\u9636\\c-advanced\\338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\Test.cpp*",
+              "RelativeToolTip": "338. \u6BD4\u7279\u4F4D\u8BA1\u6570\\Test.cpp*",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-11T08:13:09.48Z",
+              "EditorCaption": ""
             }
           ]
         }
