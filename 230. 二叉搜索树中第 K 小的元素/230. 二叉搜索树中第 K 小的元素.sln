@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "230. 二叉搜索树中第 K 小的元素", "230. 二叉搜索树中第 K 小的元素\230. 二叉搜索树中第 K 小的元素.vcxproj", "{2BBEE178-A1AE-47AF-A94B-16A547674B19}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BBEE178-A1AE-47AF-A94B-16A547674B19}.Debug|x64.ActiveCfg = Debug|x64
+		{2BBEE178-A1AE-47AF-A94B-16A547674B19}.Debug|x64.Build.0 = Debug|x64
+		{2BBEE178-A1AE-47AF-A94B-16A547674B19}.Debug|x86.ActiveCfg = Debug|Win32
+		{2BBEE178-A1AE-47AF-A94B-16A547674B19}.Debug|x86.Build.0 = Debug|Win32
+		{2BBEE178-A1AE-47AF-A94B-16A547674B19}.Release|x64.ActiveCfg = Release|x64
+		{2BBEE178-A1AE-47AF-A94B-16A547674B19}.Release|x64.Build.0 = Release|x64
+		{2BBEE178-A1AE-47AF-A94B-16A547674B19}.Release|x86.ActiveCfg = Release|Win32
+		{2BBEE178-A1AE-47AF-A94B-16A547674B19}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0C642A1C-A731-4A02-A1F8-E3563B7AF540}
+	EndGlobalSection
+EndGlobal
