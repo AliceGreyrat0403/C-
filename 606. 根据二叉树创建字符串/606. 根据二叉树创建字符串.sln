@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "606. 根据二叉树创建字符串", "606. 根据二叉树创建字符串\606. 根据二叉树创建字符串.vcxproj", "{68839D91-7A96-4ED3-A6BF-73E83A392927}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68839D91-7A96-4ED3-A6BF-73E83A392927}.Debug|x64.ActiveCfg = Debug|x64
+		{68839D91-7A96-4ED3-A6BF-73E83A392927}.Debug|x64.Build.0 = Debug|x64
+		{68839D91-7A96-4ED3-A6BF-73E83A392927}.Debug|x86.ActiveCfg = Debug|Win32
+		{68839D91-7A96-4ED3-A6BF-73E83A392927}.Debug|x86.Build.0 = Debug|Win32
+		{68839D91-7A96-4ED3-A6BF-73E83A392927}.Release|x64.ActiveCfg = Release|x64
+		{68839D91-7A96-4ED3-A6BF-73E83A392927}.Release|x64.Build.0 = Release|x64
+		{68839D91-7A96-4ED3-A6BF-73E83A392927}.Release|x86.ActiveCfg = Release|Win32
+		{68839D91-7A96-4ED3-A6BF-73E83A392927}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {357595FD-D02C-41E2-8328-8BCA3FD092A3}
+	EndGlobalSection
+EndGlobal
