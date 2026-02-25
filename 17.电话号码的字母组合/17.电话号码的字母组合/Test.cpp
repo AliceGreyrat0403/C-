@@ -1,6 +1,7 @@
 #define  _CRT_SECURE_NO_WARNINGS  1
 
-class Solution {
+class Solution 
+{
     // 全局变量
     string hash[10] = { "","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz" };
     string path;
